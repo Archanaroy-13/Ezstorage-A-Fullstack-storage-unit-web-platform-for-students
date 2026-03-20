@@ -1,0 +1,14 @@
+{
+  "name": "ezstorage",
+  "version": "1.0.0",
+  "description": "EZStorage - Luggage Storage Platform for Students",
+  "scripts": {
+    "server": "cd server && npm run dev",
+    "client": "cd client && npm start",
+    "dev": "concurrently \"npm run server\" \"npm run client\"",
+    "install-all": "npm install && cd server && npm install && cd ../client && npm install"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}
